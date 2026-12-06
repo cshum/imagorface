@@ -1,4 +1,4 @@
-IMAGOR_BASE_IMAGE ?= ghcr.io/cshum/imagor-base:vipsvips8.18.8-r23
+IMAGOR_BASE_IMAGE ?= ghcr.io/cshum/imagor-base:vips8.18.8-r23
 
 build:
 	go build -o bin/imagorface ./cmd/imagorface/main.go
