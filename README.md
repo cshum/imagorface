@@ -4,6 +4,8 @@
 [![Codecov](https://img.shields.io/codecov/c/github/cshum/imagorface)](https://codecov.io/gh/cshum/imagorface)
 [![Docker Hub](https://img.shields.io/badge/docker-shumc/imagorface-blue.svg)](https://hub.docker.com/r/shumc/imagorface/)
 
+> **Note:** For higher-accuracy face detection (embedded ONNX YuNet enabled by default) and ONNX object detection (YOLO, RT-DETR, D-FINE), see [imagorvision](https://github.com/cshum/imagorvision). `imagorface` remains available as a lightweight pure-Go Pigo alternative with no ONNX Runtime dependency.
+
 imagorface brings fast, on-the-fly face detection to [imagor](https://github.com/cshum/imagor). Built on [pigo](https://github.com/esimov/pigo) PICO cascade classifier to detect faces in an image. Detected face regions replace libvips attention heuristic as the smart crop anchor, producing face-centred crops.
 
 - **Face-centred smart crop** — detected faces as the smart crop anchor, no more headless bodies
